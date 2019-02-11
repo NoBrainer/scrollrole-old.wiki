@@ -1,3 +1,5 @@
+_**Last Updated: 11 February 2019**_
+
 # We only collect what we need.
 ScrollRole only collects the following data from its users:
 * email address - for the sake of unique users logging in and resetting passwords
