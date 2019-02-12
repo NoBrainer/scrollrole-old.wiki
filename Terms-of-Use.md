@@ -7,7 +7,7 @@ We can change these Terms at any time without notice. At our discretion, we can 
 You can find the history of our Terms [here](https://github.com/NoBrainer/ScrollRole/wiki/Terms-of-Use/_history).
 
 ### The Open-Gaming License ([OGL](http://dnd.wizards.com/articles/features/systems-reference-document-srd)) and Your Content
-ScrollRole follows the OGC (_last updated on 5 May 2016_) and only provides rules for Dungeons and Dragons (D&D) content from the Systems Reference Document (SRD).
+ScrollRole follows the OGC and only provides rules for Dungeons and Dragons (D&D) content from the Systems Reference Document (SRD).
 
 You are responsible for the content you create. This means you assume all risks related to it, including someone else’s reliance on its accuracy, or claims relating to intellectual property or other legal rights.
 
