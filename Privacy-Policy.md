@@ -4,8 +4,8 @@ _**Last Updated: 11 February 2019**_
 ScrollRole only collects the following data from its users:
 * email address - for the sake of unique users logging in and resetting passwords
 * password hash - for the sake of logging in
-* character data - for the sake of saving the characters you've built
-* rules data - for the sake of saving the rules you've built
+* character configuration - for the sake of saving the characters you've built
+* rules configuration - for the sake of saving the rules you've built
 
 # Important Notes
 * None of this data will be sold or shared to anyone else without your permission.
