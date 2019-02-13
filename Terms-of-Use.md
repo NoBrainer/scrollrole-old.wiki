@@ -21,4 +21,4 @@ No person below below the age of 13 years old may use ScrollRole. By using Scrol
 ### Limitation of Liability
 We are not liable to you for any damages that arise from your use of ScrollRole. This includes if ScrollRole is hacked or unavailable. This includes all types of damages (indirect, incidental, consequential, special, or exemplary). And it includes all kinds of legal claims, such as breach of contract, breach of warranty, tort, or any other loss.
 
-If you have any questions, feel free to contact us at vincent.incarvite@gmail.com.
+If you have any questions, feel free to contact us at developer@scrollrole.com.
